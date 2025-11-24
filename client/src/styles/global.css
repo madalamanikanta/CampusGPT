@@ -1,0 +1,71 @@
+/* Simple styling */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin: 0;
+  padding: 0;
+  background: #f6f8fa;
+  color: #111827;
+}
+
+.container {
+  max-width: 980px;
+  margin: 20px auto;
+  padding: 16px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+nav.navbar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #0b5cff;
+  color: white;
+  padding: 12px 20px;
+}
+
+nav.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-right: 12px;
+}
+
+.header-title {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.form-row {
+  margin-bottom: 12px;
+}
+
+input[type="text"], input[type="date"], textarea, select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+button {
+  background: #0b5cff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+.card {
+  padding: 12px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  background: #fff;
+}
+.small-muted { color: #6b7280; font-size: 13px; }
